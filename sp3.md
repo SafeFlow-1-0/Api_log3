@@ -34,19 +34,28 @@ A proposta utiliza dados históricos, inteligência geográfica, indicadores de 
 
 ---
 
-## 🔑 User Stories — Sprint 03
+## 🔑 User Stories (Backlog do MVP)
 
-| Rank | Prioridade | User Story | Estimativa |
-|---|---|---|---:|
-| 16 | Alta | Otimizar a distribuição das fiscalizações entre as equipes | 16h |
-| 17 | Alta | Gerar sequências de visitas para reduzir deslocamentos | 20h |
-| 18 | Alta | Equilibrar a carga de trabalho entre as equipes | 10h |
-| 19 | Média | Simular diferentes cenários operacionais | 12h |
-| 20 | Alta | Comparar os cenários histórico e otimizado | 16h |
+| Rank | Prioridade | Pergunta | User Story | Estimativa |
+|------|------------|----------|------------|------------|
+| 16 | Alta | Qual é a melhor distribuição das fiscalizações entre as equipes? | Como planejador, quero agrupar e distribuir as fiscalizações para reduzir deslocamentos e melhorar a utilização das equipes. | 16h |
+| 17 | Alta | Qual é a melhor sequência de visitas para cada equipe? | Como planejador, quero gerar roteiros otimizados para reduzir quilômetros e tempo de deslocamento. | 20h |
+| 18 | Alta | Como equilibrar a carga de trabalho no cenário otimizado? | Como gestor, quero distribuir as atividades considerando visitas, instrumentos, tempo e deslocamento para evitar desequilíbrios. | 10h |
+| 19 | Média | Como diferentes cenários afetam o planejamento das equipes? | Como planejador, quero simular mudanças na quantidade de equipes, capacidade e restrições para avaliar alternativas operacionais. | 12h |
+| 20 | Alta | Quais ganhos são obtidos ao comparar os cenários histórico e otimizado? | Como gestor, quero comparar distância, tempo, carga, cobertura e atendimentos para avaliar os benefícios e as limitações da otimização. | 16h |
 
-**Esforço total planejado: 74 horas.**
+### 📌 Resumo da Sprint 03
 
-As User Stories representam os objetivos definidos no planejamento original. A homologação integral dos resultados de otimização permanece condicionada à validação técnica.
+| Indicador | Planejamento |
+|-----------|--------------|
+| Entrega prevista | 27/11/2026 |
+| User Stories planejadas | 5 |
+| Prioridade alta | 4 |
+| Prioridade média | 1 |
+| Esforço total estimado | 74 horas |
+| Objetivo da entrega | Otimização, comparação e validação final |
+
+> As estimativas representam o esforço total previsto da equipe e poderão ser revisadas durante a execução.
 
 ---
 
